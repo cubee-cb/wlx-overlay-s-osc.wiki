@@ -1,8 +1,6 @@
-For compatibility, WlxOverlay-S implements all of the OSC parameters used by [XSOverlay](https://xsoverlay.vercel.app/OSC), as well as several more based on the same format.
+For compatibility, WlxOverlay-S implements all of the OSC parameters used by [XSOverlay](https://xsoverlay.vercel.app/OSC), as well as several more based on the same format for extended functionality.
 
 ### Overlay Parameters
-
-These parameters are the same as those used in XSOverlay and OVR Toolkit:
 
 - `isOverlayOpen` (bool): True if any overlay window is shown.
 - `isKeyboardOpen` (bool): True if the keyboard is shown.
