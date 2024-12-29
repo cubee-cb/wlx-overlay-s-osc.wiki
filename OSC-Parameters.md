@@ -14,7 +14,7 @@ These parameters are the same as those used in XSOverlay and OVR Toolkit:
 - `headsetBattery` (float 0-1): The battery level of the headset.
 - `headsetCharging` (bool): True when the headset is charging.
 - `hmdBattery` (int 0-100): Legacy OVR Toolkit style: The battery level of the headset.
-    - This may change in the future, as OVR Toolkit's docs state this parameter is a float 0-1 despite it being an int in the software.
+    - This may change in the future, as [OVR Toolkit's docs](https://wiki.ovrtoolkit.co.uk/#/OSC?id=how-do-i-use-it-1) state this parameter is a float 0-1 despite it being an int in the software.
     - It is included for compatibility and should not be used for new systems.
 
 ### Controller Parameters
