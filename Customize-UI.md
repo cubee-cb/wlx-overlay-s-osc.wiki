@@ -3,7 +3,7 @@ This requires WlxOverlay-S to be built with the `osc` feature, which is enabled 
 
 Sends an arbitrary OSC parameter to the `osc_out_port` set in the config file (default: `9000`). Values can be any of the following types: `Bool`, `Float`, `Int`, `String`, and multiple values can be sent to the same parameter at once.
 
-**Set a VRChat [avatar parameter](https://docs.vrchat.com/docs/osc-avatar-parameters#avatar-parameters--config-files) "VRCEmote" to 2:**
+**Set a VRChat [avatar parameter](https://docs.vrchat.com/docs/osc-avatar-parameters#avatar-parameters--config-files) `VRCEmote` to `2`:**
 ```yaml
       - type: SendOscValue
         parameter: "/avatar/parameters/VRCEmote"
